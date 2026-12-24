@@ -620,7 +620,7 @@ showLabelsEl.addEventListener('change', render);
 colorModeEl.addEventListener('change', render);
 refresh();
 setInterval(refresh, 1000);
-setInterval(() => { if(latest) drawMap(getMapPlanets(latest.planetSnapshots || [])); }, 120);
+setInterval(() => { if(latest) drawMap(getMapPlanets((latest.planetSnapshots || []).slice(0, 20))); }, 40);
 </script>
 </body>
 </html>
